@@ -1,0 +1,14 @@
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\bin\Debug\net9.0\ExamTasks.exe
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\bin\Debug\net9.0\ExamTasks.deps.json
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\bin\Debug\net9.0\ExamTasks.runtimeconfig.json
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\bin\Debug\net9.0\ExamTasks.dll
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\bin\Debug\net9.0\ExamTasks.pdb
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\ExamTasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\ExamTasks.AssemblyInfoInputs.cache
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\ExamTasks.AssemblyInfo.cs
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\ExamTasks.csproj.CoreCompileInputs.cache
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\ExamTasks.dll
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\refint\ExamTasks.dll
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\ExamTasks.pdb
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\ExamTasks.genruntimeconfig.cache
+C:\Users\Shahnavoz\Desktop\C#-September\ExamTasks\obj\Debug\net9.0\ref\ExamTasks.dll
